@@ -1,6 +1,27 @@
 {
  "videos": [
   {
+   "id": "concepto-070-6",
+   "titulo": "Concepto 070-6: el bajón de después de despegar (salida con atenuación de ruido)",
+   "categoria": {
+    "codigo": "070",
+    "nombre": "Procedimientos operacionales"
+   },
+   "descripcion": "Nada más despegar, el motor deja de rugir y parece que caes. Un pasajero se agarra al reposabrazos. ¿Nos caemos?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "miedoavolar",
+    "aprendeentiktok"
+   ],
+   "duracion": 62.3,
+   "fecha": 1796722706,
+   "tiktok": null,
+   "video": "concepto-070-6.mp4",
+   "portada": "concepto-070-6.jpg"
+  },
+  {
    "id": "concepto-050-4",
    "titulo": "Concepto 050-4: la nube que el radar no ve (ceniza volcánica)",
    "categoria": {
