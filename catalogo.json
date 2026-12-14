@@ -1,550 +1,550 @@
 {
-  "videos": [
-    {
-      "id": "concepto-081-4",
-      "titulo": "Para girar, el avión se inclina (alerones)",
-      "categoria": {
-        "codigo": "081",
-        "nombre": "Principios de vuelo"
-      },
-      "descripcion": "Dani gira el volante como en un coche y Turbo se tumba de lado. ¿Cómo gira un avión sin ruedas en el aire?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "alerones",
-        "aprendeentiktok"
-      ],
-      "duracion": 39.1,
-      "fecha": 1797241171,
-      "tiktok": null,
-      "video": "concepto-081-4.mp4",
-      "portada": "concepto-081-4.jpg"
-    },
-    {
-      "id": "concepto-081-3",
-      "titulo": "Para qué sirve la punta doblada del ala (winglets)",
-      "categoria": {
-        "codigo": "081",
-        "nombre": "Principios de vuelo"
-      },
-      "descripcion": "La aleta doblada de la punta del ala no está para salir bien en las fotos. Ahorra combustible. ¿Cómo lo hace un trozo de chapa?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "winglets",
-        "aprendeentiktok"
-      ],
-      "duracion": 37.9,
-      "fecha": 1797238800,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7719083653694754070",
-      "video": "concepto-081-3.mp4",
-      "portada": "concepto-081-3.jpg"
-    },
-    {
-      "id": "concepto-021-1",
-      "titulo": "Concepto 021-1: por qué un avión no arranca solo (el motor pequeño que arranca a los grandes)",
-      "categoria": {
-        "codigo": "021",
-        "nombre": "Conocimiento general de aeronaves"
-      },
-      "descripcion": "Dani quiere dar chispa y salir ya. Capi le dice que así el motor no arranca. ¿Por qué?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "motores",
-        "aprendeentiktok"
-      ],
-      "duracion": 60.6,
-      "fecha": 1797066000,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7718341409723485462",
-      "video": "concepto-021-1.mp4",
-      "portada": "concepto-021-1.jpg"
-    },
-    {
-      "id": "concepto-070-6",
-      "titulo": "Concepto 070-6: el bajón de después de despegar (salida con atenuación de ruido)",
-      "categoria": {
-        "codigo": "070",
-        "nombre": "Procedimientos operacionales"
-      },
-      "descripcion": "Nada más despegar, el motor deja de rugir y parece que caes. Un pasajero se agarra al reposabrazos. ¿Nos caemos?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "miedoavolar",
-        "aprendeentiktok"
-      ],
-      "duracion": 62.3,
-      "fecha": 1796893200,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7717598564720971030",
-      "video": "concepto-070-6.mp4",
-      "portada": "concepto-070-6.jpg"
-    },
-    {
-      "id": "concepto-050-4",
-      "titulo": "Concepto 050-4: la nube que el radar no ve (ceniza volcánica)",
-      "categoria": {
-        "codigo": "050",
-        "nombre": "Meteorología"
-      },
-      "descripcion": "El radar dice «limpio». Fuera hay una nube que puede apagar los motores. ¿Cómo sale Turbo de ahí?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "cenizavolcanica",
-        "aprendeentiktok"
-      ],
-      "duracion": 43.4,
-      "fecha": 1796720400,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7716856606658530582",
-      "video": "concepto-050-4.mp4",
-      "portada": "concepto-050-4.jpg"
-    },
-    {
-      "id": "concepto-032-3",
-      "titulo": "Concepto 032-3: por qué el avión despega contra el viento",
-      "categoria": {
-        "codigo": "032",
-        "nombre": "Performance"
-      },
-      "descripcion": "Dani quiere despegar con el viento a favor, para ir más rápido. Capi dice que no. ¿Por qué los aviones despegan contra el viento?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "despegue",
-        "aprendeentiktok"
-      ],
-      "duracion": 41.0,
-      "fecha": 1796547600,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7716114229937409302",
-      "video": "concepto-032-3.mp4",
-      "portada": "concepto-032-3.jpg"
-    },
-    {
-      "id": "concepto-061-3",
-      "titulo": "El viento en diagonal se parte en dos",
-      "categoria": {
-        "codigo": "061",
-        "nombre": "Navegación general"
-      },
-      "descripcion": "Viento de 25 nudos, pero llega torcido. ¿Cuánto empuja de cara y cuánto de lado?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "avion",
-        "aprendeentiktok"
-      ],
-      "duracion": 46.1,
-      "fecha": 1796374800,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7715371791346175254",
-      "video": "concepto-061-3.mp4",
-      "portada": "concepto-061-3.jpg"
-    },
-    {
-      "id": "concepto-061-2",
-      "titulo": "Para ir a Singapur, sal hacia el norte",
-      "categoria": {
-        "codigo": "061",
-        "nombre": "Navegación general"
-      },
-      "descripcion": "Turbo va de Nueva York a Singapur, que está al sur. Capi pone rumbo casi al norte. ¿Se ha equivocado de mapa?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "navegacion",
-        "aprendeentiktok"
-      ],
-      "duracion": 38.5,
-      "fecha": 1796202000,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7714630011025739030",
-      "video": "concepto-061-2.mp4",
-      "portada": "concepto-061-2.jpg"
-    },
-    {
-      "id": "concepto-090-2",
-      "titulo": "El 7500, el número que pide ayuda sin hablar",
-      "categoria": {
-        "codigo": "090",
-        "nombre": "Comunicaciones"
-      },
-      "descripcion": "Un avión marca 7500 y la controladora pregunta. Por radio, ni un carraspeo. ¿Dedo torpe o va en serio?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "controladoraerea",
-        "aprendeentiktok"
-      ],
-      "duracion": 65.6,
-      "fecha": 1795856400,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7713145378001997078",
-      "video": "concepto-090-2.mp4",
-      "portada": "concepto-090-2.jpg"
-    },
-    {
-      "id": "concepto-090-1",
-      "titulo": "MAYDAY o PAN PAN",
-      "categoria": {
-        "codigo": "090",
-        "nombre": "Comunicaciones"
-      },
-      "descripcion": "Un pasajero se pone malo y Dani agarra el micro para gritar MAYDAY. Capi lo frena. ¿Esto es MAYDAY o PAN PAN?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "mayday",
-        "aprendeentiktok"
-      ],
-      "duracion": 87.4,
-      "fecha": 1795770000,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7712774332723842326",
-      "video": "concepto-090-1.mp4",
-      "portada": "concepto-090-1.jpg"
-    },
-    {
-      "id": "concepto-010-2",
-      "titulo": "Por qué el avión da vueltas antes de aterrizar",
-      "categoria": {
-        "codigo": "010",
-        "nombre": "Derecho aéreo"
-      },
-      "descripcion": "El avión da vueltas sobre el aeropuerto y un pasajero empieza a contarlas. ¿Queda combustible para tanta vuelta?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "avion",
-        "aprendeentiktok"
-      ],
-      "duracion": 41.2,
-      "fecha": 1795683600,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7712403896022453526",
-      "video": "concepto-010-2.mp4",
-      "portada": "concepto-010-2.jpg"
-    },
-    {
-      "id": "concepto-081-2",
-      "titulo": "El ala que se abre antes de aterrizar (flaps y slats)",
-      "categoria": {
-        "codigo": "081",
-        "nombre": "Principios de vuelo"
-      },
-      "descripcion": "Capi pide «Flaps» y al ala de Turbo le salen piezas por detrás y por delante. ¿Se está desmontando?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "flaps",
-        "aprendeentiktok"
-      ],
-      "duracion": 85.6,
-      "fecha": 1795424400,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7711290504176209154",
-      "video": "concepto-081-2.mp4",
-      "portada": "concepto-081-2.jpg"
-    },
-    {
-      "id": "concepto-050-3",
-      "titulo": "Por qué el avión rodea las tormentas",
-      "categoria": {
-        "codigo": "050",
-        "nombre": "Meteorología"
-      },
-      "descripcion": "Dani quiere rozar la tormenta por el borde para llegar antes. Capi se atusa el bigote. ¿A cuánta distancia se rodea una tormenta?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "tormentas",
-        "aprendeentiktok"
-      ],
-      "duracion": 79.2,
-      "fecha": 1795251600,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7710548375082388758",
-      "video": "concepto-050-3.mp4",
-      "portada": "concepto-050-3.jpg"
-    },
-    {
-      "id": "concepto-070-5",
-      "titulo": "Volar con algo que no funciona: la MEL",
-      "categoria": {
-        "codigo": "070",
-        "nombre": "Procedimientos operacionales"
-      },
-      "descripcion": "Capi anuncia: «Un pequeño problema técnico. Ya está resuelto». ¿Seguro? ¿Puede volar Turbo con algo roto?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "seguridadaerea",
-        "aprendeentiktok"
-      ],
-      "duracion": 79.5,
-      "fecha": 1795078800,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7709805670278892802",
-      "video": "concepto-070-5.mp4",
-      "portada": "concepto-070-5.jpg"
-    },
-    {
-      "id": "concepto-070-4",
-      "titulo": "Aterrizar sin ver la pista (altura de decisión y categorías CAT I, II y III)",
-      "categoria": {
-        "codigo": "070",
-        "nombre": "Procedimientos operacionales"
-      },
-      "descripcion": "Niebla cerrada y Turbo va a aterrizar sin ver la pista. ¿Hasta dónde puede bajar a ciegas?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "niebla",
-        "aprendeentiktok"
-      ],
-      "duracion": 84.5,
-      "fecha": 1794992400,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7709434437292920087",
-      "video": "concepto-070-4.mp4",
-      "portada": "concepto-070-4.jpg"
-    },
-    {
-      "id": "concepto-070-3",
-      "titulo": "La correa invisible del bimotor: por qué casi no se cruza la Antártida",
-      "categoria": {
-        "codigo": "070",
-        "nombre": "Procedimientos operacionales"
-      },
-      "descripcion": "Miras el mapa de vuelos y por la Antártida casi no pasa nadie. Capi dice que Turbo lleva una correa invisible. ¿Qué correa?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "antartida",
-        "aprendeentiktok"
-      ],
-      "duracion": 89.8,
-      "fecha": 1794906000,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7709063289422007574",
-      "video": "concepto-070-3.mp4",
-      "portada": "concepto-070-3.jpg"
-    },
-    {
-      "id": "concepto-061-1",
-      "titulo": "El avión que aterriza de lado (viento cruzado: cangrejo y enderezado)",
-      "categoria": {
-        "codigo": "061",
-        "nombre": "Navegación general"
-      },
-      "descripcion": "Con viento de lado, Turbo baja hacia la pista con el morro mirando a otro sitio. Dani no lo entiende: ¿vamos a la pista de al lado?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "vientocruzado",
-        "aprendeentiktok"
-      ],
-      "duracion": 75.1,
-      "fecha": 1794855600,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7708847721167211798",
-      "video": "concepto-061-1.mp4",
-      "portada": "concepto-061-1.jpg"
-    },
-    {
-      "id": "concepto-031-1",
-      "titulo": "Por qué un avión que vuelve tira combustible",
-      "categoria": {
-        "codigo": "031",
-        "nombre": "Masa y centrado"
-      },
-      "descripcion": "A los pocos minutos de despegar, Capi decide volver y soltar combustible en el aire. ¿Tirarlo? ¿No es mejor guardarlo?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "combustible",
-        "aprendeentiktok"
-      ],
-      "duracion": 79.2,
-      "fecha": 1794828600,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7708730526898703638",
-      "video": "concepto-031-1.mp4",
-      "portada": "concepto-031-1.jpg"
-    },
-    {
-      "id": "concepto-050-2",
-      "titulo": "Baches con el cielo despejado",
-      "categoria": {
-        "codigo": "050",
-        "nombre": "Meteorología"
-      },
-      "descripcion": "Cielo azul, ni una nube, y el café de Capi acaba en su bigote. ¿Cómo puede haber baches si en el cielo no hay nada?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "turbulencias",
-        "aprendeentiktok"
-      ],
-      "duracion": 75.9,
-      "fecha": 1794772320,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7708488617433337110",
-      "video": "concepto-050-2.mp4",
-      "portada": "concepto-050-2.jpg"
-    },
-    {
-      "id": "concepto-032-2",
-      "titulo": "Un avión que esquía sobre el agua",
-      "categoria": {
-        "codigo": "032",
-        "nombre": "Performance"
-      },
-      "descripcion": "Llueve, Capi frena a fondo y el avión sigue de paseo. ¿A partir de qué velocidad se pone a esquiar sobre el agua?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "hidroplaneo",
-        "aprendeentiktok"
-      ],
-      "duracion": 88.3,
-      "fecha": 1794733200,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7708321888354733334",
-      "video": "concepto-032-2.mp4",
-      "portada": "concepto-032-2.jpg"
-    },
-    {
-      "id": "concepto-010-1",
-      "titulo": "La frontera de los 10 000 pies",
-      "categoria": {
-        "codigo": "010",
-        "nombre": "Derecho aéreo"
-      },
-      "descripcion": "Por debajo de 10 000 pies, el avión no pasa de 250 nudos y en cabina no se habla de la cena. ¿Por qué?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "cabinaesteril",
-        "aprendeentiktok"
-      ],
-      "duracion": 83.5,
-      "fecha": 1794646800,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707950465366904086",
-      "video": "concepto-010-1.mp4",
-      "portada": "concepto-010-1.jpg"
-    },
-    {
-      "id": "concepto-070-2",
-      "titulo": "Lo que deja un avión grande en el aire",
-      "categoria": {
-        "codigo": "070",
-        "nombre": "Procedimientos operacionales"
-      },
-      "descripcion": "El avión grande ya ha pasado. ¿Por qué nos dejan 9 km detrás de él?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "estelaturbulenta",
-        "aprendeentiktok"
-      ],
-      "duracion": 88.7,
-      "fecha": 1794594600,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707726013056158999",
-      "video": "concepto-070-2.mp4",
-      "portada": "concepto-070-2.jpg"
-    },
-    {
-      "id": "concepto-040-2",
-      "titulo": "Por qué duelen los oídos al bajar",
-      "categoria": {
-        "codigo": "040",
-        "nombre": "Factores humanos"
-      },
-      "descripcion": "Al subir en avión, los oídos se destapan solos. Al bajar, duelen. ¿Por qué?",
-      "etiquetas": [
-        "aviacion",
-        "oidos",
-        "piloto",
-        "ATPL",
-        "aprendeentiktok"
-      ],
-      "duracion": 80.2,
-      "fecha": 1794557100,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707564120505257218",
-      "video": "concepto-040-2.mp4",
-      "portada": "concepto-040-2.jpg"
-    },
-    {
-      "id": "concepto-070-1",
-      "titulo": "Si el TCAS y el controlador no coinciden (el RA manda)",
-      "categoria": {
-        "codigo": "070",
-        "nombre": "Procedimientos operacionales"
-      },
-      "descripcion": "El controlador dice «baje» y la máquina anticolisión, «suba». ¿A quién hace caso el piloto?",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "TCAS",
-        "aprendeentiktok"
-      ],
-      "duracion": 76.9,
-      "fecha": 1794477780,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707224192051072278",
-      "video": "concepto-070-1.mp4",
-      "portada": "concepto-070-1.jpg"
-    },
-    {
-      "id": "concepto-081-1",
-      "titulo": "El colchón de aire de la pista (efecto suelo)",
-      "categoria": {
-        "codigo": "081",
-        "nombre": "Principios de vuelo"
-      },
-      "descripcion": "¿Existe el colchón de aire que hace flotar a un avión justo antes de tocar la pista? Dos manuales oficiales no se ponen de acuerdo. Turbo lo comprueba.",
-      "etiquetas": [
-        "aviacion",
-        "piloto",
-        "ATPL",
-        "ciencia",
-        "aprendeentiktok"
-      ],
-      "duracion": 77.3,
-      "fecha": 1794467969,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707181202272242966",
-      "video": "concepto-081-1.mp4",
-      "portada": "concepto-081-1.jpg"
-    },
-    {
-      "id": "concepto-050-1",
-      "titulo": "Agua líquida a diez bajo cero",
-      "categoria": {
-        "codigo": "050",
-        "nombre": "Meteorología"
-      },
-      "descripcion": "¿De qué está hecha una nube a 5 bajo cero? Dani apuesta un café a que es nieve.",
-      "etiquetas": [
-        "aviacion",
-        "pilotos",
-        "ciencia",
-        "meteorologia",
-        "aprendeentiktok"
-      ],
-      "duracion": 67.9,
-      "fecha": 1794447010,
-      "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707091111017205014",
-      "video": "concepto-050-1.mp4",
-      "portada": "concepto-050-1.jpg"
-    }
-  ]
+ "videos": [
+  {
+   "id": "concepto-081-4",
+   "titulo": "Para girar, el avión se inclina (alerones)",
+   "categoria": {
+    "codigo": "081",
+    "nombre": "Principios de vuelo"
+   },
+   "descripcion": "Dani gira el volante como en un coche y Turbo se tumba de lado. ¿Cómo gira un avión sin ruedas en el aire?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "alerones",
+    "aprendeentiktok"
+   ],
+   "duracion": 39.1,
+   "fecha": 1797241171,
+   "tiktok": null,
+   "video": "concepto-081-4.mp4",
+   "portada": "concepto-081-4.jpg"
+  },
+  {
+   "id": "concepto-081-3",
+   "titulo": "Para qué sirve la punta doblada del ala (winglets)",
+   "categoria": {
+    "codigo": "081",
+    "nombre": "Principios de vuelo"
+   },
+   "descripcion": "La aleta doblada de la punta del ala no está para salir bien en las fotos. Ahorra combustible. ¿Cómo lo hace un trozo de chapa?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "winglets",
+    "aprendeentiktok"
+   ],
+   "duracion": 37.9,
+   "fecha": 1797238800,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7719083653694754070",
+   "video": "concepto-081-3.mp4",
+   "portada": "concepto-081-3.jpg"
+  },
+  {
+   "id": "concepto-021-1",
+   "titulo": "Concepto 021-1: por qué un avión no arranca solo (el motor pequeño que arranca a los grandes)",
+   "categoria": {
+    "codigo": "021",
+    "nombre": "Conocimiento general de aeronaves"
+   },
+   "descripcion": "Dani quiere dar chispa y salir ya. Capi le dice que así el motor no arranca. ¿Por qué?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "motores",
+    "aprendeentiktok"
+   ],
+   "duracion": 60.6,
+   "fecha": 1797066000,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7718341409723485462",
+   "video": "concepto-021-1.mp4",
+   "portada": "concepto-021-1.jpg"
+  },
+  {
+   "id": "concepto-070-6",
+   "titulo": "Concepto 070-6: el bajón de después de despegar (salida con atenuación de ruido)",
+   "categoria": {
+    "codigo": "070",
+    "nombre": "Procedimientos operacionales"
+   },
+   "descripcion": "Nada más despegar, el motor deja de rugir y parece que caes. Un pasajero se agarra al reposabrazos. ¿Nos caemos?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "miedoavolar",
+    "aprendeentiktok"
+   ],
+   "duracion": 62.3,
+   "fecha": 1796893200,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7717598564720971030",
+   "video": "concepto-070-6.mp4",
+   "portada": "concepto-070-6.jpg"
+  },
+  {
+   "id": "concepto-050-4",
+   "titulo": "Concepto 050-4: la nube que el radar no ve (ceniza volcánica)",
+   "categoria": {
+    "codigo": "050",
+    "nombre": "Meteorología"
+   },
+   "descripcion": "El radar dice «limpio». Fuera hay una nube que puede apagar los motores. ¿Cómo sale Turbo de ahí?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "cenizavolcanica",
+    "aprendeentiktok"
+   ],
+   "duracion": 43.4,
+   "fecha": 1796720400,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7716856606658530582",
+   "video": "concepto-050-4.mp4",
+   "portada": "concepto-050-4.jpg"
+  },
+  {
+   "id": "concepto-032-3",
+   "titulo": "Concepto 032-3: por qué el avión despega contra el viento",
+   "categoria": {
+    "codigo": "032",
+    "nombre": "Performance"
+   },
+   "descripcion": "Dani quiere despegar con el viento a favor, para ir más rápido. Capi dice que no. ¿Por qué los aviones despegan contra el viento?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "despegue",
+    "aprendeentiktok"
+   ],
+   "duracion": 41.0,
+   "fecha": 1796547600,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7716114229937409302",
+   "video": "concepto-032-3.mp4",
+   "portada": "concepto-032-3.jpg"
+  },
+  {
+   "id": "concepto-061-3",
+   "titulo": "El viento en diagonal se parte en dos",
+   "categoria": {
+    "codigo": "061",
+    "nombre": "Navegación general"
+   },
+   "descripcion": "Viento de 25 nudos, pero llega torcido. ¿Cuánto empuja de cara y cuánto de lado?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "avion",
+    "aprendeentiktok"
+   ],
+   "duracion": 46.1,
+   "fecha": 1796374800,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7715371791346175254",
+   "video": "concepto-061-3.mp4",
+   "portada": "concepto-061-3.jpg"
+  },
+  {
+   "id": "concepto-061-2",
+   "titulo": "Para ir a Singapur, sal hacia el norte",
+   "categoria": {
+    "codigo": "061",
+    "nombre": "Navegación general"
+   },
+   "descripcion": "Turbo va de Nueva York a Singapur, que está al sur. Capi pone rumbo casi al norte. ¿Se ha equivocado de mapa?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "navegacion",
+    "aprendeentiktok"
+   ],
+   "duracion": 38.5,
+   "fecha": 1796202000,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7714630011025739030",
+   "video": "concepto-061-2.mp4",
+   "portada": "concepto-061-2.jpg"
+  },
+  {
+   "id": "concepto-090-2",
+   "titulo": "El 7500, el número que pide ayuda sin hablar",
+   "categoria": {
+    "codigo": "090",
+    "nombre": "Comunicaciones"
+   },
+   "descripcion": "Un avión marca 7500 y la controladora pregunta. Por radio, ni un carraspeo. ¿Dedo torpe o va en serio?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "controladoraerea",
+    "aprendeentiktok"
+   ],
+   "duracion": 65.6,
+   "fecha": 1795856400,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7713145378001997078",
+   "video": "concepto-090-2.mp4",
+   "portada": "concepto-090-2.jpg"
+  },
+  {
+   "id": "concepto-090-1",
+   "titulo": "MAYDAY o PAN PAN",
+   "categoria": {
+    "codigo": "090",
+    "nombre": "Comunicaciones"
+   },
+   "descripcion": "Un pasajero se pone malo y Dani agarra el micro para gritar MAYDAY. Capi lo frena. ¿Esto es MAYDAY o PAN PAN?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "mayday",
+    "aprendeentiktok"
+   ],
+   "duracion": 87.4,
+   "fecha": 1795770000,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7712774332723842326",
+   "video": "concepto-090-1.mp4",
+   "portada": "concepto-090-1.jpg"
+  },
+  {
+   "id": "concepto-010-2",
+   "titulo": "Por qué el avión da vueltas antes de aterrizar",
+   "categoria": {
+    "codigo": "010",
+    "nombre": "Derecho aéreo"
+   },
+   "descripcion": "El avión da vueltas sobre el aeropuerto y un pasajero empieza a contarlas. ¿Queda combustible para tanta vuelta?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "avion",
+    "aprendeentiktok"
+   ],
+   "duracion": 41.2,
+   "fecha": 1795683600,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7712403896022453526",
+   "video": "concepto-010-2.mp4",
+   "portada": "concepto-010-2.jpg"
+  },
+  {
+   "id": "concepto-081-2",
+   "titulo": "El ala que se abre antes de aterrizar (flaps y slats)",
+   "categoria": {
+    "codigo": "081",
+    "nombre": "Principios de vuelo"
+   },
+   "descripcion": "Capi pide «Flaps» y al ala de Turbo le salen piezas por detrás y por delante. ¿Se está desmontando?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "flaps",
+    "aprendeentiktok"
+   ],
+   "duracion": 85.6,
+   "fecha": 1795424400,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7711290504176209154",
+   "video": "concepto-081-2.mp4",
+   "portada": "concepto-081-2.jpg"
+  },
+  {
+   "id": "concepto-050-3",
+   "titulo": "Por qué el avión rodea las tormentas",
+   "categoria": {
+    "codigo": "050",
+    "nombre": "Meteorología"
+   },
+   "descripcion": "Dani quiere rozar la tormenta por el borde para llegar antes. Capi se atusa el bigote. ¿A cuánta distancia se rodea una tormenta?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "tormentas",
+    "aprendeentiktok"
+   ],
+   "duracion": 79.2,
+   "fecha": 1795251600,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7710548375082388758",
+   "video": "concepto-050-3.mp4",
+   "portada": "concepto-050-3.jpg"
+  },
+  {
+   "id": "concepto-070-5",
+   "titulo": "Volar con algo que no funciona: la MEL",
+   "categoria": {
+    "codigo": "070",
+    "nombre": "Procedimientos operacionales"
+   },
+   "descripcion": "Capi anuncia: «Un pequeño problema técnico. Ya está resuelto». ¿Seguro? ¿Puede volar Turbo con algo roto?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "seguridadaerea",
+    "aprendeentiktok"
+   ],
+   "duracion": 79.5,
+   "fecha": 1795078800,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7709805670278892802",
+   "video": "concepto-070-5.mp4",
+   "portada": "concepto-070-5.jpg"
+  },
+  {
+   "id": "concepto-070-4",
+   "titulo": "Aterrizar sin ver la pista (altura de decisión y categorías CAT I, II y III)",
+   "categoria": {
+    "codigo": "070",
+    "nombre": "Procedimientos operacionales"
+   },
+   "descripcion": "Niebla cerrada y Turbo va a aterrizar sin ver la pista. ¿Hasta dónde puede bajar a ciegas?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "niebla",
+    "aprendeentiktok"
+   ],
+   "duracion": 84.5,
+   "fecha": 1794992400,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7709434437292920087",
+   "video": "concepto-070-4.mp4",
+   "portada": "concepto-070-4.jpg"
+  },
+  {
+   "id": "concepto-070-3",
+   "titulo": "La correa invisible del bimotor: por qué casi no se cruza la Antártida",
+   "categoria": {
+    "codigo": "070",
+    "nombre": "Procedimientos operacionales"
+   },
+   "descripcion": "Miras el mapa de vuelos y por la Antártida casi no pasa nadie. Capi dice que Turbo lleva una correa invisible. ¿Qué correa?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "antartida",
+    "aprendeentiktok"
+   ],
+   "duracion": 89.8,
+   "fecha": 1794906000,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7709063289422007574",
+   "video": "concepto-070-3.mp4",
+   "portada": "concepto-070-3.jpg"
+  },
+  {
+   "id": "concepto-061-1",
+   "titulo": "El avión que aterriza de lado (viento cruzado: cangrejo y enderezado)",
+   "categoria": {
+    "codigo": "061",
+    "nombre": "Navegación general"
+   },
+   "descripcion": "Con viento de lado, Turbo baja hacia la pista con el morro mirando a otro sitio. Dani no lo entiende: ¿vamos a la pista de al lado?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "vientocruzado",
+    "aprendeentiktok"
+   ],
+   "duracion": 75.1,
+   "fecha": 1794855600,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7708847721167211798",
+   "video": "concepto-061-1.mp4",
+   "portada": "concepto-061-1.jpg"
+  },
+  {
+   "id": "concepto-031-1",
+   "titulo": "Por qué un avión que vuelve tira combustible",
+   "categoria": {
+    "codigo": "031",
+    "nombre": "Masa y centrado"
+   },
+   "descripcion": "A los pocos minutos de despegar, Capi decide volver y soltar combustible en el aire. ¿Tirarlo? ¿No es mejor guardarlo?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "combustible",
+    "aprendeentiktok"
+   ],
+   "duracion": 79.2,
+   "fecha": 1794828600,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7708730526898703638",
+   "video": "concepto-031-1.mp4",
+   "portada": "concepto-031-1.jpg"
+  },
+  {
+   "id": "concepto-050-2",
+   "titulo": "Baches con el cielo despejado",
+   "categoria": {
+    "codigo": "050",
+    "nombre": "Meteorología"
+   },
+   "descripcion": "Cielo azul, ni una nube, y el café de Capi acaba en su bigote. ¿Cómo puede haber baches si en el cielo no hay nada?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "turbulencias",
+    "aprendeentiktok"
+   ],
+   "duracion": 75.9,
+   "fecha": 1794772320,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7708488617433337110",
+   "video": "concepto-050-2.mp4",
+   "portada": "concepto-050-2.jpg"
+  },
+  {
+   "id": "concepto-032-2",
+   "titulo": "Un avión que esquía sobre el agua",
+   "categoria": {
+    "codigo": "032",
+    "nombre": "Performance"
+   },
+   "descripcion": "Llueve, Capi frena a fondo y el avión sigue de paseo. ¿A partir de qué velocidad se pone a esquiar sobre el agua?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "hidroplaneo",
+    "aprendeentiktok"
+   ],
+   "duracion": 88.3,
+   "fecha": 1794733200,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7708321888354733334",
+   "video": "concepto-032-2.mp4",
+   "portada": "concepto-032-2.jpg"
+  },
+  {
+   "id": "concepto-010-1",
+   "titulo": "La frontera de los 10 000 pies",
+   "categoria": {
+    "codigo": "010",
+    "nombre": "Derecho aéreo"
+   },
+   "descripcion": "Por debajo de 10 000 pies, el avión no pasa de 250 nudos y en cabina no se habla de la cena. ¿Por qué?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "cabinaesteril",
+    "aprendeentiktok"
+   ],
+   "duracion": 83.5,
+   "fecha": 1794646800,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707950465366904086",
+   "video": "concepto-010-1.mp4",
+   "portada": "concepto-010-1.jpg"
+  },
+  {
+   "id": "concepto-070-2",
+   "titulo": "Lo que deja un avión grande en el aire",
+   "categoria": {
+    "codigo": "070",
+    "nombre": "Procedimientos operacionales"
+   },
+   "descripcion": "El avión grande ya ha pasado. ¿Por qué nos dejan 9 km detrás de él?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "estelaturbulenta",
+    "aprendeentiktok"
+   ],
+   "duracion": 88.7,
+   "fecha": 1794594600,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707726013056158999",
+   "video": "concepto-070-2.mp4",
+   "portada": "concepto-070-2.jpg"
+  },
+  {
+   "id": "concepto-040-2",
+   "titulo": "Por qué duelen los oídos al bajar",
+   "categoria": {
+    "codigo": "040",
+    "nombre": "Factores humanos"
+   },
+   "descripcion": "Al subir en avión, los oídos se destapan solos. Al bajar, duelen. ¿Por qué?",
+   "etiquetas": [
+    "aviacion",
+    "oidos",
+    "piloto",
+    "ATPL",
+    "aprendeentiktok"
+   ],
+   "duracion": 80.2,
+   "fecha": 1794557100,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707564120505257218",
+   "video": "concepto-040-2.mp4",
+   "portada": "concepto-040-2.jpg"
+  },
+  {
+   "id": "concepto-070-1",
+   "titulo": "Si el TCAS y el controlador no coinciden (el RA manda)",
+   "categoria": {
+    "codigo": "070",
+    "nombre": "Procedimientos operacionales"
+   },
+   "descripcion": "El controlador dice «baje» y la máquina anticolisión, «suba». ¿A quién hace caso el piloto?",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "TCAS",
+    "aprendeentiktok"
+   ],
+   "duracion": 76.9,
+   "fecha": 1794477780,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707224192051072278",
+   "video": "concepto-070-1.mp4",
+   "portada": "concepto-070-1.jpg"
+  },
+  {
+   "id": "concepto-081-1",
+   "titulo": "El colchón de aire de la pista (efecto suelo)",
+   "categoria": {
+    "codigo": "081",
+    "nombre": "Principios de vuelo"
+   },
+   "descripcion": "¿Existe el colchón de aire que hace flotar a un avión justo antes de tocar la pista? Dos manuales oficiales no se ponen de acuerdo. Turbo lo comprueba.",
+   "etiquetas": [
+    "aviacion",
+    "piloto",
+    "ATPL",
+    "ciencia",
+    "aprendeentiktok"
+   ],
+   "duracion": 77.3,
+   "fecha": 1794467969,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707181202272242966",
+   "video": "concepto-081-1.mp4",
+   "portada": "concepto-081-1.jpg"
+  },
+  {
+   "id": "concepto-050-1",
+   "titulo": "Agua líquida a diez bajo cero",
+   "categoria": {
+    "codigo": "050",
+    "nombre": "Meteorología"
+   },
+   "descripcion": "¿De qué está hecha una nube a 5 bajo cero? Dani apuesta un café a que es nieve.",
+   "etiquetas": [
+    "aviacion",
+    "pilotos",
+    "ciencia",
+    "meteorologia",
+    "aprendeentiktok"
+   ],
+   "duracion": 67.9,
+   "fecha": 1794447010,
+   "tiktok": "https://www.tiktok.com/@cuaderno.de.vuelo/video/7707091111017205014",
+   "video": "concepto-050-1.mp4",
+   "portada": "concepto-050-1.jpg"
+  }
+ ]
 }
